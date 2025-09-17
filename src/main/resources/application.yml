@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: JwtAuthenticationDemo
+  datasource:
+    url: jdbc:mysql://localhost:3306/user
+    username: root
+    password: 1111
+  jpa:
+    hibernate:
+      ddl-auto: update
+jwt:
+  secret: MySuperSecretKey1234567890MySuperSecretKey1234567890
+  access:
+    expiration: 120000
+  refresh:
+    expiration: 604800000
+
